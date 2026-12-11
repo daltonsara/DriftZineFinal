@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: lightgray url("images/paper.webp") repeat; color: black; font-family: Arial, sans-serif; }
+header, footer { background: black; color: white; }
+header a, footer a { color: white; text-decoration: none; }
+.top-bar { max-width: 1100px; margin: auto; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.logo { font-family: Impact, Arial, sans-serif; font-size: 32px; font-style: italic; font-weight: bold; }
+.logo span { color: darkred; }
+nav { display: flex; justify-content: center; flex-wrap: wrap; border-top: 1px solid gray; }
+nav a { padding: 12px 20px; font-family: 'Courier New', monospace; font-size: 13px; font-weight: bold; }
+nav a:hover { background: darkred; }
+.active { background: darkred; }
+main { width: 92%; max-width: 1100px; margin: 35px auto; }
+h1, h2 { font-family: Impact, Arial, sans-serif; font-style: italic; font-weight: bold; }
+h2 { font-size: 48px; line-height: 1; margin: 12px 0 22px; }
+p { font-size: 16px; line-height: 1.65; }
+.small-text, .page-info, .sources { font-family: 'Courier New', monospace; font-size: 12px; font-weight: bold; }
+.red-text { color: darkred; }
+.page-info { display: flex; justify-content: space-between; border-bottom: 2px solid black; padding-bottom: 10px; letter-spacing: 1px; }
+.checker { height: 28px; background: url("images/checker.png") repeat-x; border: 1px solid black; }
+
+.cover-box { border: 2px solid black; padding: 20px 24px 24px; }
+#title { font-size: 240px; line-height: 1; margin: 20px 0 8px; letter-spacing: -2px; }
+#title span { color: darkred; }
+.car-picture { margin: 0; }
+.car-picture img { width: 100%; display: block; }
+
+.cover-bottom { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-top: 22px; }
+.cover-bottom h2 { margin: 8px 0 14px; }
+.number-box { background: darkred; color: white; padding: 10px 18px; text-align: center; font-family: 'Courier New', monospace; font-weight: bold; }
+.number-box strong { font-family: Impact, Arial, sans-serif; font-size: 58px; line-height: 1; }
+
+.intro { margin: 55px 0 35px; }
+.columns { display: flex; gap: 34px; }
+.column { flex: 1; min-width: 0; }
+.big-text { font-size: 20px; font-weight: bold; }
+.sources { border-top: 1px solid black; padding-top: 12px; }
+.sources a { color: darkred; }
+.black-box { background: black; color: white; padding: 25px; border-left: 12px solid darkred; }
+.black-box span { font-family: 'Courier New', monospace; font-size: 12px; }
+.black-box p { font-family: Impact, Arial, sans-serif; font-size: 72px; font-weight: bold; line-height: 1; margin: 15px 0; }
+.black-box em { color: red; }
+.page-links { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 25px 0 0; }
+.page-link { background: darkred; color: white; padding: 14px 20px; text-decoration: none; font-weight: bold; }
+.page-link:hover { background: black; }
+footer { padding: 22px 4%; display: flex; justify-content: space-between; gap: 15px; font-family: 'Courier New', monospace; font-size: 12px; }
+
+.hero { border: 2px solid black; padding: 20px 24px; }
+.page-title { font-size: 130px; line-height: 1; margin: 25px 0; }
+.page-title span { color: darkred; }
+.content-section { margin: 48px 0; }
+.picture { margin: 20px 0; }
+.picture img { width: 100%; display: block; border: 2px solid black; }
+
+
+.columns .black-box p { font-size: 40px; overflow-wrap: break-word; }
+
